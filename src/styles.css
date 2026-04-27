@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #27160f;
+  background: #fff7ed;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow: hidden;
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  letter-spacing: -0.01em;
+  background:
+    radial-gradient(circle at top, rgba(251, 191, 36, 0.1), transparent 28%),
+    linear-gradient(180deg, #fff8ef 0%, #f8f3ec 100%);
+}
+
+button {
+  font: inherit;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.menu-category-anchor.ant-anchor-wrapper {
+  background: transparent;
+}
+
+.menu-category-anchor .ant-anchor {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.menu-category-anchor .ant-anchor::before,
+.menu-category-anchor .ant-anchor-ink {
+  display: none;
+}
+
+.menu-category-anchor .ant-anchor-link {
+  padding: 0;
+}
+
+.menu-category-anchor .ant-anchor-link-title {
+  position: relative;
+  display: block;
+  min-height: 36px;
+  overflow: hidden;
+  border-radius: 0;
+  padding: 0.5rem 0.35rem 0.5rem 0.8rem;
+  background: transparent;
+  color: rgb(146 136 126);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1rem;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.menu-category-anchor .ant-anchor-link-title:hover {
+  color: #27160f;
+}
+
+.menu-category-anchor .ant-anchor-link-active > .ant-anchor-link-title {
+  color: #27160f;
+  font-weight: 600;
+}
